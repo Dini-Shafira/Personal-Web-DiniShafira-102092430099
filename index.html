@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Web - Dini Shafira</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+    <h1>Personal Web</h1>
+
+    <img class="profil" src="18.png" alt="Foto Profil">
+
+    <div class="info">
+        <h2>Dini Shafira</h2>
+        <p>102092430099 / Fakultas Informatika / Sistem Informasi</p>
+    </div>
+
+    <div class="social-icons">
+        <a href="https://github.com/Dini-Shafira" target="_blank">
+            <img src="GIT.jpeg" alt="Github">
+        </a>
+        <a href="https://www.instagram.com/saphirrewhale/" target="_blank">
+            <img src="IG.jpeg" alt="Instagram">
+        </a>
+        <a href="https://www.linkedin.com/in/dini-shafira-kristi-kuway-893365328/" target="_blank">
+            <img src="LINK.jpeg" alt="LinkedIn">
+        </a>
+    </div>
+
+    <table border="1" align="center" cellpadding="10">
+        <tr>
+            <th>Hobi</th>
+            <th>Kota</th>
+            <th>Email</th>
+        </tr>
+        <tr>
+            <td>Membaca</td>
+            <td>Purwokerto</td>
+            <td>dini.shafira@example.com</td>
+        </tr>
+    </table>
+
+    <p id="tanggal"></p>
+
+    <script>
+        var now = new Date();
+        document.getElementById("tanggal").innerHTML =
+            "Tanggal & Waktu sekarang: " + now.toLocaleString();
+    </script>
+
+</body>
+</html>
